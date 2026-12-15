@@ -1,8 +1,8 @@
 # Pump.fun 6H Paper Sprint — Selective Momentum Bot
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815)
-[![repo](https://img.shields.io/badge/github-zalana28%2Fpump--sprint--dec15-181717)](https://github.com/zalana28/pump-sprint-dec15)
-[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![make.fun](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815/zalana28/pump-sprint-dec15/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815/zalana28/pump-sprint-dec15/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815)
 
 A deterministic paper-trading bot for make.fun's `pumpfun-replay` template
 (`pumpfun-forward-6h`, ranked by `net_pnl`), entered in the
